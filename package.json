@@ -1,0 +1,30 @@
+{
+  "name": "vt-showcase-generator",
+  "version": "2.0.0",
+  "description": "Modular VT template showcase generator with retry logic and error tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "showcase": "node src/index.js --path ../templates-vt/ --fromscript"
+  },
+  "keywords": [
+    "showcase",
+    "screenshots",
+    "templates",
+    "vt"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "prompt-sync": "^4.2.0",
+    "puppeteer": "^21.11.0",
+    "puppeteer-cluster": "^0.24.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "sass": "^1.69.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
